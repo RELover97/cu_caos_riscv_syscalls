@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВВОД</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Одна ошибка — два представления</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Пример: write(-1, buf, 1) <tspan font-family="DejaVu Sans">→</tspan> EBADF</text>
+<rect x="48" y="208" width="572" height="354" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="58" y="221" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="248" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">C / libc</text>
+<text xml:space="preserve" x="68" y="287" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">write(...) = -1</text>
+<text xml:space="preserve" x="68" y="321" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">errno = EBADF (9)</text>
+<text xml:space="preserve" x="68" y="355" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">errno читаем лишь</text>
+<text xml:space="preserve" x="68" y="389" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">после ошибки</text>
+<rect x="660" y="208" width="572" height="354" rx="14" fill="#FFDBD8" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="670" y="221" width="5" height="30" rx="2" fill="#B94040" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="684" y="248" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Raw ecall</text>
+<text xml:space="preserve" x="680" y="287" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">a0 = -9</text>
+<text xml:space="preserve" x="680" y="321" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">-EBADF</text>
+<text xml:space="preserve" x="680" y="355" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">errno не устанавливается</text>
+<text xml:space="preserve" x="680" y="389" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Проверяем сам результат</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">brk — особый случай, не следует общей схеме отрицательного кода ошибки.</text>
+</svg>

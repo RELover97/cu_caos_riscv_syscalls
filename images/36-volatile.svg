@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВСТРОЕННЫЙ ASM</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">volatile и memory — разные обещания</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Вставка ecall имеет наблюдаемый эффект даже без использования результата</text>
+<rect x="48" y="208" width="572" height="354" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="58" y="221" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="248" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">asm volatile</text>
+<text xml:space="preserve" x="68" y="287" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Не удалять как ненужную</text>
+<text xml:space="preserve" x="68" y="321" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Не считать чистым выражением</text>
+<text xml:space="preserve" x="68" y="355" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Не гарантирует абсолютную</text>
+<text xml:space="preserve" x="68" y="389" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">позицию относительно всего кода</text>
+<rect x="660" y="208" width="572" height="354" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="670" y="221" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="684" y="248" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">&quot;memory&quot;</text>
+<text xml:space="preserve" x="680" y="287" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Учитывать чтение/запись</text>
+<text xml:space="preserve" x="680" y="321" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">неописанной памяти</text>
+<text xml:space="preserve" x="680" y="355" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Не переносить доступы</text>
+<text xml:space="preserve" x="680" y="389" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">через барьер компилятора</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Для raw write нужны и volatile (эффект вывода), и memory (ядро читает буфер).</text>
+</svg>

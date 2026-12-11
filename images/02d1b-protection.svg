@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАЩИТА</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Защита: правила ядра и проверка CPU</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">ОС задаёт политику доступа, аппаратура не позволяет её обойти</text>
+<rect x="48" y="184" width="554" height="397" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="226" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Программная часть · ядро</text>
+<text xml:space="preserve" x="70" y="263" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Пример правил для приложения A</text>
+<rect x="70" y="297" width="300" height="64" rx="8" fill="#FFDBD8" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="220" y="336.0" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142D42">Память ядра</text>
+<rect x="70" y="369" width="300" height="64" rx="8" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="220" y="408.0" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">Память другого процесса</text>
+<rect x="70" y="441" width="300" height="73" rx="8" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="220" y="484.5" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142D42">Память приложения A</text>
+<text xml:space="preserve" x="385" y="326" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#9C342B">Нет доступа</text>
+<text xml:space="preserve" x="385" y="398" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142D42">Не отображена</text>
+<text xml:space="preserve" x="385" y="469" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#176C55">Доступна</text>
+<text xml:space="preserve" x="385" y="495" font-family="Open Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#142D42">по правилам</text>
+<text xml:space="preserve" x="70" y="553" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Ядро настраивает правила изоляции.</text>
+<path d="M608 383 L672 383" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="678" y="184" width="554" height="397" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="700" y="226" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Аппаратная часть · процессор</text>
+<text xml:space="preserve" x="700" y="263" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">CPU проверяет доступ при исполнении.</text>
+<rect x="700" y="292" width="510" height="114" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="710" y="305" width="5" height="30" rx="2" fill="#68849B" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="724" y="332" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Обращение к памяти</text>
+<text xml:space="preserve" x="720" y="371" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Проверка адреса и прав</text>
+<rect x="700" y="422" width="510" height="114" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="710" y="435" width="5" height="30" rx="2" fill="#68849B" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="724" y="462" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Специальная операция</text>
+<text xml:space="preserve" x="720" y="501" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Проверка текущего режима CPU</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#142D42">Права на память тоже проверяет аппаратура. Режим CPU защищает в том числе настройки самой защиты.</text>
+</svg>

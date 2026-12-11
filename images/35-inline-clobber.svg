@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВСТРОЕННЫЙ ASM</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Clobber: компилятор должен знать про t0</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Увеличиваем байт по указателю p</text>
+<rect x="48" y="190" width="625" height="372" rx="14" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="235" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">lbu</tspan> <tspan fill="#8DD9F8">t0</tspan>, <tspan fill="#FBD38D">0</tspan>(%<tspan fill="#FBD38D">0</tspan>)</text>
+<text xml:space="preserve" x="72" y="284" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">add</tspan> <tspan fill="#8DD9F8">t0</tspan>, <tspan fill="#8DD9F8">t0</tspan>, %<tspan fill="#FBD38D">1</tspan></text>
+<text xml:space="preserve" x="72" y="333" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">sb</tspan>  <tspan fill="#8DD9F8">t0</tspan>, <tspan fill="#FBD38D">0</tspan>(%<tspan fill="#FBD38D">0</tspan>)</text>
+<text xml:space="preserve" x="72" y="382" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB"></text>
+<text xml:space="preserve" x="72" y="431" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB">: : <tspan fill="#FBD38D">&quot;r&quot;</tspan>(p), <tspan fill="#FBD38D">&quot;r&quot;</tspan>(delta)</text>
+<text xml:space="preserve" x="72" y="480" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="400" text-anchor="start" fill="#E7F1FB">  : <tspan fill="#FBD38D">&quot;t0&quot;</tspan>, <tspan fill="#FBD38D">&quot;memory&quot;</tspan></text>
+<text xml:space="preserve" x="728" y="220" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">Память по адресу p</text>
+<rect x="730" y="245" width="150" height="65" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="805.0" y="286" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">40</text>
+<path d="M885 278 L980 278" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="987" y="245" width="150" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="1062.0" y="286" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">40</text>
+<text xml:space="preserve" x="1062" y="336" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">t0 после lbu</text>
+<path d="M1062 342 L1062 382" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="987" y="390" width="150" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="1062.0" y="431" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">42</text>
+<text xml:space="preserve" x="1062" y="480" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">t0 после add</text>
+<path d="M983 422 L883 422" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="730" y="390" width="150" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="805.0" y="431" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">42</text>
+<text xml:space="preserve" x="805" y="480" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#142D42">память после sb</text>
+<text xml:space="preserve" x="728" y="534" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">delta = 2, t0 и память изменились</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">memory описывает доступ к неописанной памяти; это барьер компилятора, не CPU fence.</text>
+</svg>

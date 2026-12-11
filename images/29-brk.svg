@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ПАМЯТЬ</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">brk: граница области данных</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Виртуальные адреса растут вверх; B — текущая граница heap</text>
+<text xml:space="preserve" x="352" y="200" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">До brk</text>
+<rect x="164" y="230" width="376" height="82" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="352" y="278" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Свободная область</text>
+<rect x="164" y="312" width="376" height="83" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="352" y="361" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Ещё не выделено</text>
+<rect x="164" y="395" width="376" height="83" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="352" y="443" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Существующий heap</text>
+<rect x="164" y="478" width="376" height="83" rx="0" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="352" y="527" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">.data / .bss</text>
+<path d="M118 560 L118 231" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="156" y="400" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" text-anchor="end" fill="#142D42">B</text>
+<polyline points="162,395 204,395" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="932" y="200" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">После brk(B + 4096)</text>
+<rect x="744" y="230" width="376" height="82" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="932" y="278" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Свободная область</text>
+<rect x="744" y="312" width="376" height="83" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="932" y="361" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">4096 новых байт</text>
+<rect x="744" y="395" width="376" height="83" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="932" y="443" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Существующий heap</text>
+<rect x="744" y="478" width="376" height="83" rx="0" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="932" y="527" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">.data / .bss</text>
+<path d="M698 560 L698 231" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="736" y="317" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" text-anchor="end" fill="#142D42">B+4096</text>
+<polyline points="742,312 784,312" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="736" y="400" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" text-anchor="end" fill="#142D42">B</text>
+<path d="M570 352 L700 352" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Схема условная, не в масштабе. brk меняет виртуальную границу доступной памяти.</text>
+</svg>

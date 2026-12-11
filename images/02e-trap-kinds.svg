@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">МЕХАНИЗМ TRAP</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Trap: событие, меняющее ход исполнения</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">CPU передаёт управление заранее настроенному обработчику</text>
+<rect x="48" y="200" width="558" height="186" rx="14" fill="#FFDBD8" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="58" y="213" width="5" height="30" rx="2" fill="#B94040" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="240" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Исключение</text>
+<text xml:space="preserve" x="68" y="279" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Связано с текущей инструкцией</text>
+<text xml:space="preserve" x="68" y="313" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Например: запрещённое чтение CSR</text>
+<rect x="674" y="200" width="558" height="186" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="684" y="213" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="698" y="240" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Прерывание</text>
+<text xml:space="preserve" x="694" y="279" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Не зависит от текущей инструкции</text>
+<text xml:space="preserve" x="694" y="313" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Например: событие таймера</text>
+<polyline points="327,390 327,419 640,419 640,452" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<polyline points="953,390 953,419 640,419 640,452" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<rect x="266" y="460" width="748" height="108" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="640" y="499" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">Обработчик события в ядре ОС</text>
+<text xml:space="preserve" x="640" y="538" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#142D42">Ядро определяет дальнейшие действия</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Trap — общий механизм. Далее используем его намеренно для запроса услуги у ядра.</text>
+</svg>

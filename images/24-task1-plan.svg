@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАДАЧА 1</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Задача 1: конвейер из одного байта</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Размер входа неизвестен; один буфер используется многократно</text>
+<rect x="48" y="222" width="376" height="166" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="58" y="235" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="262" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Прочитать</text>
+<text xml:space="preserve" x="68" y="301" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">read(0,&amp;b,1)</text>
+<text xml:space="preserve" x="68" y="335" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">a0 = ?</text>
+<rect x="452" y="222" width="376" height="166" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="462" y="235" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="476" y="262" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Преобразовать</text>
+<text xml:space="preserve" x="472" y="301" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">97 ≤ b ≤ 122?</text>
+<text xml:space="preserve" x="472" y="335" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">если да: b − 32</text>
+<rect x="856" y="222" width="376" height="166" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="866" y="235" width="5" height="30" rx="2" fill="#17876F" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="880" y="262" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Записать</text>
+<text xml:space="preserve" x="876" y="301" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">write(1,&amp;b,1)</text>
+<text xml:space="preserve" x="876" y="335" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">a0 = 1?</text>
+<path d="M429 302 L447 302" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<path d="M833 302 L851 302" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<polyline points="1044,390 1044,460 236,460 236,393" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="640" y="451" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">успех: следующий байт</text>
+<rect x="48" y="520" width="376" height="60" rx="14" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="236" y="558" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">EOF <tspan font-family="DejaVu Sans">→</tspan> exit_group(0)</text>
+<polyline points="72,389 72,515" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<rect x="856" y="520" width="376" height="60" rx="14" fill="#FFDBD8" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="1044" y="558" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">ошибка <tspan font-family="DejaVu Sans">→</tspan> exit_group(1)</text>
+<polyline points="1207,389 1207,515" fill="none" stroke="#526F8D" stroke-width="3.5" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">На EINTR повторяем ту же операцию; прочие ошибки чтения или записи завершают программу.</text>
+</svg>

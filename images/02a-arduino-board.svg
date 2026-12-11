@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ОТ ОБОРУДОВАНИЯ К ОС</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Arduino Uno R3: программа управляет светодиодом</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Пример bare metal: встроенный светодиод на цифровом выводе D13</text>
+<rect x="55" y="195" width="642" height="375" rx="24" fill="#087B80" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="82" y="240" font-family="Open Sans, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#FFFFFF">Arduino Uno R3</text>
+<rect x="55" y="300" width="65" height="112" rx="5" fill="#C6D1DA" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="86" y="358" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" text-anchor="middle" fill="#142D42">USB</text>
+<rect x="147" y="260" width="512" height="38" rx="6" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="159" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="194" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="229" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="264" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="299" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="334" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="369" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="404" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="439" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="474" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="509" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="544" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="579" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<rect x="614" y="268" width="22" height="22" rx="2" fill="#B6C5CE" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="641" y="253" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" text-anchor="end" fill="#FFFFFF">D13</text>
+<rect x="192" y="364" width="300" height="112" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="342" y="405" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF">ATmega328P</text>
+<text xml:space="preserve" x="342" y="441" font-family="Open Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#FFFFFF">микроконтроллер</text>
+<rect x="554" y="364" width="93" height="76" rx="10" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="601" y="397" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" fill="#142D42">LED L</text>
+<text xml:space="preserve" x="601" y="424" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" text-anchor="middle" fill="#142D42">D13</text>
+<path d="M498 402 L550 402" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="342" y="516" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Плата содержит всё необходимое</text>
+<text xml:space="preserve" x="342" y="543" font-family="Open Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#FFFFFF">для запуска скетча Blink</text>
+<rect x="750" y="205" width="482" height="160" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="760" y="218" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="774" y="245" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Программа</text>
+<text xml:space="preserve" x="770" y="284" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Загружаем скетч в плату</text>
+<text xml:space="preserve" x="770" y="318" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Код запускается после старта</text>
+<rect x="750" y="405" width="482" height="152" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="760" y="418" width="5" height="30" rx="2" fill="#17876F" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="774" y="445" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Устройство</text>
+<text xml:space="preserve" x="770" y="484" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Вывод D13 меняет состояние</text>
+<text xml:space="preserve" x="770" y="518" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Встроенный LED загорается</text>
+<path d="M991 370 L991 400" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142D42">Это функциональная схема платы. Для Blink не требуется внешний светодиод или операционная система.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВЫВОД</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">puts: удобство высокого уровня</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Что скрывается за одной строкой C</text>
+<rect x="48" y="245" width="264" height="250" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="58" y="258" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="285" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Программа</text>
+<text xml:space="preserve" x="68" y="324" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">puts(str)</text>
+<text xml:space="preserve" x="68" y="358" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">строка до NUL</text>
+<path d="M315 370 L350 370" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="354" y="245" width="264" height="250" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="364" y="258" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="378" y="285" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">libc / stdio</text>
+<text xml:space="preserve" x="374" y="324" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Длина</text>
+<text xml:space="preserve" x="374" y="358" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Добавить LF</text>
+<text xml:space="preserve" x="374" y="392" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Буферизация</text>
+<path d="M621 370 L656 370" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="660" y="245" width="264" height="250" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="670" y="258" width="5" height="30" rx="2" fill="#7447B5" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="684" y="285" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Ядро</text>
+<text xml:space="preserve" x="680" y="324" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">write</text>
+<text xml:space="preserve" x="680" y="358" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">fd + адрес</text>
+<text xml:space="preserve" x="680" y="392" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">+ длина</text>
+<path d="M927 370 L962 370" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="966" y="245" width="264" height="250" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="976" y="258" width="5" height="30" rx="2" fill="#17876F" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="990" y="285" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">stdout</text>
+<text xml:space="preserve" x="986" y="324" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Hello, world!</text>
+<text xml:space="preserve" x="986" y="358" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">и перевод строки</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Один вызов puts не обязан соответствовать одному write; буфер может сбрасываться позже.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАЩИТА</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Один процессор — два режима</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Два состояния одного CPU, а не два разных процессора</text>
+<rect x="48" y="196" width="572" height="159" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="68" y="232" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">Момент A: код приложения</text>
+<rect x="68" y="252" width="532" height="80" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="86" y="282" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#FBD38D">0x00010000</tspan></text>
+<text xml:space="preserve" x="86" y="313" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">addi</tspan> <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#FBD38D">1</tspan></text>
+<path d="M334.0 360 L334.0 385" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="392" width="572" height="184" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="68" y="428" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">Состояние того же CPU</text>
+<text xml:space="preserve" x="68" y="464" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">PC: 0x00010000</text>
+<rect x="68" y="480" width="532" height="76" rx="8" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="334.0" y="509" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142D42">Текущий режим</text>
+<text xml:space="preserve" x="334.0" y="540" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">Пользовательский</text>
+<rect x="660" y="196" width="572" height="159" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="680" y="232" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">Момент B: код ядра</text>
+<rect x="680" y="252" width="532" height="80" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="698" y="282" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#FBD38D">0xffffffc000001000</tspan></text>
+<text xml:space="preserve" x="698" y="313" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">addi</tspan> <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#FBD38D">1</tspan></text>
+<path d="M946.0 360 L946.0 385" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="660" y="392" width="572" height="184" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="680" y="428" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">Состояние того же CPU</text>
+<text xml:space="preserve" x="680" y="464" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">PC: 0xffffffc000001000</text>
+<rect x="680" y="480" width="532" height="76" rx="8" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="946.0" y="509" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142D42">Текущий режим</text>
+<text xml:space="preserve" x="946.0" y="540" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">Привилегированный</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142D42">Одна и та же обычная инструкция допустима в обоих режимах. Как меняется режим — разберём далее.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">МЕХАНИЗМ СИСТЕМНОГО ВЫЗОВА</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Один системный вызов целиком</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Один CPU последовательно исполняет код приложения, ядра и снова приложения</text>
+<rect x="48" y="233" width="376" height="337" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="68" y="271" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">До запроса</text>
+<rect x="68" y="292" width="336" height="93" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="84" y="323" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#FBD38D">0x00010000</tspan></text>
+<text xml:space="preserve" x="84" y="360" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">ecall</tspan></text>
+<rect x="68" y="402" width="336" height="81" rx="9" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="236.0" y="431" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142D42">Режим CPU</text>
+<text xml:space="preserve" x="236.0" y="461" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Пользовательский</text>
+<text xml:space="preserve" x="68" y="531" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">Запрос: записать 14 байт</text>
+<rect x="452" y="233" width="376" height="337" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="472" y="271" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">Вход в ядро</text>
+<rect x="472" y="292" width="336" height="93" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="488" y="323" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#FBD38D">0xffffffc000001000</tspan></text>
+<text xml:space="preserve" x="488" y="360" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#FFFFFF">Обработка write</text>
+<rect x="472" y="402" width="336" height="81" rx="9" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="640.0" y="431" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142D42">Режим CPU</text>
+<text xml:space="preserve" x="640.0" y="461" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Привилегированный</text>
+<text xml:space="preserve" x="472" y="531" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">Ядро обслуживает запрос</text>
+<rect x="856" y="233" width="376" height="337" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="876" y="271" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">После возврата</text>
+<rect x="876" y="292" width="336" height="93" rx="9" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="892" y="323" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#FBD38D">0x00010004</tspan></text>
+<text xml:space="preserve" x="892" y="360" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">addi</tspan> <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#8DD9F8">t1</tspan>, <tspan fill="#FBD38D">1</tspan></text>
+<rect x="876" y="402" width="336" height="81" rx="9" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="1044.0" y="431" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142D42">Режим CPU</text>
+<text xml:space="preserve" x="1044.0" y="461" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Пользовательский</text>
+<text xml:space="preserve" x="876" y="531" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">a0 = 14</text>
+<text xml:space="preserve" x="438" y="199" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">trap</text>
+<text xml:space="preserve" x="842" y="199" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">sret</text>
+<path d="M424 218 L450 218" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<path d="M828 218 L854 218" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Адреса условные. При входе и возврате меняются PC и режим, но процессор остаётся тем же.</text>
+</svg>

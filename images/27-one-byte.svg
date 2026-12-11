@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАДАЧА 1</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Один байт проходит весь цикл</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Вход: q! <tspan font-family="DejaVu Sans">→</tspan> выход: Q!; показано состояние первой итерации</text>
+<text xml:space="preserve" x="48" y="220" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">stdin</text>
+<rect x="48" y="251" width="95" height="65" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="95.5" y="292" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">71</text>
+<text xml:space="preserve" x="95.5" y="241" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="400" text-anchor="middle" fill="#142D42">q</text>
+<rect x="143" y="251" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="190.5" y="292" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">21</text>
+<text xml:space="preserve" x="190.5" y="241" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="400" text-anchor="middle" fill="#142D42">!</text>
+<text xml:space="preserve" x="48" y="360" font-family="Open Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142D42">Следующий байт: !</text>
+<rect x="375" y="202" width="380" height="128" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="385" y="215" width="5" height="30" rx="2" fill="#BD7912" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="399" y="242" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">После read</text>
+<text xml:space="preserve" x="395" y="281" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">[s0] = 0x71 (q)</text>
+<rect x="375" y="431" width="380" height="128" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="385" y="444" width="5" height="30" rx="2" fill="#17876F" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="399" y="471" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">После sb</text>
+<text xml:space="preserve" x="395" y="510" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">[s0] = 0x51 (Q)</text>
+<path d="M244 283 L368 283" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="291" y="263" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" text-anchor="middle" fill="#142D42">read</text>
+<path d="M565 337 L565 423" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="585" y="374" font-family="Open Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142D42">lbu / addi −32 / sb</text>
+<path d="M762 495 L902 495" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="829" y="475" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#142D42">write</text>
+<text xml:space="preserve" x="915" y="430" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">stdout</text>
+<rect x="915" y="462" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="962.5" y="503" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">51</text>
+<text xml:space="preserve" x="962.5" y="452" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="400" text-anchor="middle" fill="#142D42">Q</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Сначала записываем Q, потом читаем ! в ту же ячейку; после EOF байт не обрабатываем.</text>
+</svg>

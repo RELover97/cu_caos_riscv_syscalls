@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАДАЧА 1</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">lbu вместо lb: байт как число</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Например, в памяти хранится 0xFF</text>
+<rect x="48" y="190" width="594" height="388" rx="14" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="74" y="232" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#8DD9F8">lbu</tspan> <tspan fill="#8DD9F8">t0</tspan>, <tspan fill="#FBD38D">0</tspan>(<tspan fill="#8DD9F8">s0</tspan>)</text>
+<text xml:space="preserve" x="74" y="269" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#92A9B7"># t0 = 255</tspan></text>
+<text xml:space="preserve" x="74" y="306" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="400" text-anchor="start" fill="#E7F1FB"></text>
+<text xml:space="preserve" x="74" y="343" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="400" text-anchor="start" fill="#E7F1FB">lb  <tspan fill="#8DD9F8">t0</tspan>, <tspan fill="#FBD38D">0</tspan>(<tspan fill="#8DD9F8">s0</tspan>)</text>
+<text xml:space="preserve" x="74" y="380" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="400" text-anchor="start" fill="#E7F1FB"><tspan fill="#92A9B7"># t0 = -1</tspan></text>
+<rect x="690" y="190" width="542" height="388" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="700" y="203" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="714" y="230" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Почему lbu</text>
+<text xml:space="preserve" x="710" y="269" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Диапазон 0…255</text>
+<text xml:space="preserve" x="710" y="303" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Удобен для ASCII</text>
+<text xml:space="preserve" x="710" y="337" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">bltu / bgtu сравнивают</text>
+<text xml:space="preserve" x="710" y="371" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">без знака</text>
+<text xml:space="preserve" x="710" y="405" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">sb пишет младшие 8 бит</text>
+<path d="M646 385 L685 385" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Для остальных байтов, включая 0x00 и 0xFF, значение должно сохраниться.</text>
+</svg>

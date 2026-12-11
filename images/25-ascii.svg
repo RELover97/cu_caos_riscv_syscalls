@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ЗАДАЧА 1</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">ASCII: меняем только диапазон a…z</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Все остальные значения 0…255 остаются без изменений</text>
+<text xml:space="preserve" x="48" y="222" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142D42">Границы диапазона</text>
+<rect x="48" y="250" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="95.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">96</text>
+<rect x="143" y="250" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="190.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">97</text>
+<rect x="238" y="250" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="285.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">98</text>
+<rect x="333" y="250" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="380.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">…</text>
+<rect x="428" y="250" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="475.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">121</text>
+<rect x="523" y="250" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="570.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">122</text>
+<rect x="618" y="250" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="665.5" y="291" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">123</text>
+<rect x="48" y="330" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="95.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">`</text>
+<rect x="143" y="330" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="190.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">a</text>
+<rect x="238" y="330" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="285.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">b</text>
+<rect x="333" y="330" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="380.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">…</text>
+<rect x="428" y="330" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="475.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">y</text>
+<rect x="523" y="330" width="95" height="65" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="570.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">z</text>
+<rect x="618" y="330" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="665.5" y="371" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">{</text>
+<text xml:space="preserve" x="48" y="438" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142D42">После преобразования</text>
+<rect x="48" y="467" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="95.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">`</text>
+<rect x="143" y="467" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="190.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">A</text>
+<rect x="238" y="467" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="285.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">B</text>
+<rect x="333" y="467" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="380.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">…</text>
+<rect x="428" y="467" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="475.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">Y</text>
+<rect x="523" y="467" width="95" height="65" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="570.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">Z</text>
+<rect x="618" y="467" width="95" height="65" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="665.5" y="508" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" text-anchor="middle" fill="#142D42">{</text>
+<rect x="760" y="250" width="472" height="282" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="770" y="263" width="5" height="30" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="784" y="290" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Правило</text>
+<text xml:space="preserve" x="780" y="329" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">если 97 ≤ b ≤ 122:</text>
+<text xml:space="preserve" x="780" y="363" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">    b <tspan font-family="DejaVu Sans">←</tspan> b − 32</text>
+<text xml:space="preserve" x="780" y="397" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">иначе:</text>
+<text xml:space="preserve" x="780" y="431" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">    b остаётся прежним</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Не используем locale и Unicode-преобразование; задача определена над ASCII-байтами.</text>
+</svg>

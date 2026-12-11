@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">МЕХАНИЗМ СИСТЕМНОГО ВЫЗОВА</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">sret: возврат из обработчика</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Тот же запрос: записано 14 байт, приложение должно продолжить работу</text>
+<rect x="48" y="190" width="554" height="384" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="231" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Ядро готовит возврат</text>
+<rect x="70" y="255" width="510" height="62" rx="8" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="90" y="294" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a0 = 14</text>
+<text xml:space="preserve" x="270" y="294" font-family="Open Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142D42">Результат записи</text>
+<rect x="70" y="328" width="510" height="62" rx="8" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="90" y="367" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#142D42">0x10000 + 4</text>
+<text xml:space="preserve" x="305" y="367" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142D42">Адрес продолжения</text>
+<text xml:space="preserve" x="70" y="435" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Восстанавливает контекст</text>
+<rect x="70" y="462" width="510" height="74" rx="8" fill="#12283B" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="90" y="508" font-family="DejaVu Sans Mono, monospace" font-size="32" font-weight="700" text-anchor="start" fill="#E7F1FB">sret</text>
+<rect x="678" y="190" width="554" height="384" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="700" y="231" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Приложение продолжает</text>
+<rect x="700" y="255" width="510" height="62" rx="8" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="720" y="294" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">pc = 0x10004</text>
+<rect x="700" y="328" width="510" height="62" rx="8" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="720" y="367" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a0 = 14</text>
+<text xml:space="preserve" x="900" y="367" font-family="Open Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142D42">Получен результат</text>
+<rect x="700" y="432" width="510" height="104" rx="10" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="955" y="472" font-family="Open Sans, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#142D42">Режим CPU</text>
+<text xml:space="preserve" x="955" y="510" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Пользовательский</text>
+<path d="M608 383 L672 383" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">sret восстанавливает адрес продолжения и режим CPU. Обычная ret режим не меняет.</text>
+</svg>

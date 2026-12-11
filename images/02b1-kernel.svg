@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ОТ ОБОРУДОВАНИЯ К ОС</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Что такое ядро операционной системы</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Ядро — программа, которая управляет общими ресурсами компьютера</text>
+<rect x="48" y="182" width="572" height="58" rx="10" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="334" y="219" font-family="Open Sans, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#142D42">Приложение A</text>
+<path d="M334 243 L334 273" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="660" y="182" width="572" height="58" rx="10" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="946" y="219" font-family="Open Sans, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#142D42">Приложение B</text>
+<path d="M946 243 L946 273" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="48" y="278" width="1184" height="213" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="314" font-family="Open Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#142D42">Ядро ОС (kernel)</text>
+<rect x="68" y="332" width="374" height="143" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="78" y="345" width="5" height="30" rx="2" fill="#68849B" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="92" y="372" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Управляет памятью</text>
+<text xml:space="preserve" x="88" y="411" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Выделяет память</text>
+<text xml:space="preserve" x="88" y="445" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Разделяет приложения</text>
+<rect x="453" y="332" width="374" height="143" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="463" y="345" width="5" height="30" rx="2" fill="#68849B" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="477" y="372" font-family="Open Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142D42">Планирует выполнение</text>
+<text xml:space="preserve" x="473" y="411" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Распределяет время CPU</text>
+<text xml:space="preserve" x="473" y="445" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Переключает задачи</text>
+<rect x="838" y="332" width="374" height="143" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<rect x="848" y="345" width="5" height="30" rx="2" fill="#68849B" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="862" y="372" font-family="Open Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#142D42">Управляет вводом-выводом</text>
+<text xml:space="preserve" x="858" y="411" font-family="Open Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142D42">Работает с драйверами</text>
+<text xml:space="preserve" x="858" y="445" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142D42">Обслуживает файлы и устройства</text>
+<path d="M255 494 L255 522" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="68" y="527" width="374" height="61" rx="8" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="255" y="565" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Оперативная память</text>
+<path d="M640 494 L640 522" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="453" y="527" width="374" height="61" rx="8" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="640" y="565" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Процессор</text>
+<path d="M1025 494 L1025 522" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="838" y="527" width="374" height="61" rx="8" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="1025" y="565" font-family="Open Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">Диски, экран, сеть</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Ядро — тоже программа: его код и данные находятся в памяти и требуют защиты.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВЫВОД</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">LF и NUL — разные байты</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Перевод строки виден в выводе, терминатор C — часть представления строки</text>
+<text xml:space="preserve" x="300" y="209" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">В памяти C</text>
+<rect x="150" y="237" width="300" height="66" rx="0" fill="#E8EDF2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="138" y="278" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42">buf+3</text>
+<text xml:space="preserve" x="220" y="278" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">00</text>
+<text xml:space="preserve" x="375" y="278" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">NUL</text>
+<rect x="150" y="313" width="300" height="66" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="138" y="354" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42">buf+2</text>
+<text xml:space="preserve" x="220" y="354" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">0A</text>
+<text xml:space="preserve" x="375" y="354" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">LF</text>
+<rect x="150" y="389" width="300" height="66" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="138" y="430" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42">buf+1</text>
+<text xml:space="preserve" x="220" y="430" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">69</text>
+<text xml:space="preserve" x="375" y="430" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">i</text>
+<rect x="150" y="465" width="300" height="66" rx="0" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="138" y="506" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42">buf+0</text>
+<text xml:space="preserve" x="220" y="506" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">48</text>
+<text xml:space="preserve" x="375" y="506" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">H</text>
+<text xml:space="preserve" x="920" y="209" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">В stdout</text>
+<rect x="770" y="237" width="300" height="66" rx="0" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="758" y="278" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42"> +2</text>
+<text xml:space="preserve" x="840" y="278" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">0A</text>
+<text xml:space="preserve" x="995" y="278" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">LF</text>
+<rect x="770" y="313" width="300" height="66" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="758" y="354" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42"> +1</text>
+<text xml:space="preserve" x="840" y="354" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">69</text>
+<text xml:space="preserve" x="995" y="354" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">i</text>
+<rect x="770" y="389" width="300" height="66" rx="0" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="758" y="430" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#142D42"> +0</text>
+<text xml:space="preserve" x="840" y="430" font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="700" text-anchor="middle" fill="#142D42">48</text>
+<text xml:space="preserve" x="995" y="430" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" text-anchor="middle" fill="#142D42">H</text>
+<path d="M470 376 L739 376" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="604" y="353" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="middle" fill="#142D42">write(..., 3)</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">LF = Line Feed = 0x0A = \n. NUL = 0x00 = \0. write не добавляет и не убирает байты.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ВЫВОД</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">syscall(64, …) и прямой ecall</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Одинаковый запрос write, разная раскладка аргументов</text>
+<text xml:space="preserve" x="48" y="207" font-family="Open Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142D42">ABI функции C: call syscall</text>
+<text xml:space="preserve" x="815" y="207" font-family="Open Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142D42">ABI ядра: ecall</text>
+<rect x="48" y="235" width="385" height="65" rx="7" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="277" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a0</text>
+<text xml:space="preserve" x="165" y="277" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">64 · номер</text>
+<rect x="48" y="313" width="385" height="65" rx="7" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="355" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a1</text>
+<text xml:space="preserve" x="165" y="355" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">1 · fd</text>
+<rect x="48" y="391" width="385" height="65" rx="7" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="433" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a2</text>
+<text xml:space="preserve" x="165" y="433" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">p · адрес</text>
+<rect x="48" y="469" width="385" height="65" rx="7" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="511" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a3</text>
+<text xml:space="preserve" x="165" y="511" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">14 · длина</text>
+<rect x="847" y="235" width="385" height="65" rx="7" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="869" y="277" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a7</text>
+<text xml:space="preserve" x="964" y="277" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">64 · номер</text>
+<path d="M441 267 L839 267" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="847" y="313" width="385" height="65" rx="7" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="869" y="355" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a0</text>
+<text xml:space="preserve" x="964" y="355" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">1 · fd</text>
+<path d="M441 345 L839 345" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="847" y="391" width="385" height="65" rx="7" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="869" y="433" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a1</text>
+<text xml:space="preserve" x="964" y="433" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">p · адрес</text>
+<path d="M441 423 L839 423" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="847" y="469" width="385" height="65" rx="7" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="869" y="511" font-family="DejaVu Sans Mono, monospace" font-size="27" font-weight="700" text-anchor="start" fill="#142D42">a2</text>
+<text xml:space="preserve" x="964" y="511" font-family="Open Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#142D42">14 · длина</text>
+<path d="M441 501 L839 501" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<rect x="513" y="235" width="254" height="299" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="640" y="345" font-family="Open Sans, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#142D42">libc</text>
+<text xml:space="preserve" x="640" y="385" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#142D42">переставляет</text>
+<text xml:space="preserve" x="640" y="420" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#142D42">аргументы</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">syscall — обёртка libc. Она также преобразует отрицательные коды ошибки в -1 + errno.</text>
+</svg>

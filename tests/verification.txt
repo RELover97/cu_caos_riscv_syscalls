@@ -1,0 +1,24 @@
+Verification of the Arduino-focused revision
+============================================
+- Based on the previous Git snapshot b23a540; both original lecture/task files are unchanged.
+- 48 SVG diagrams generated, text widths checked with Pillow, XML parsed and rasterized with CairoSVG; redesigned introduction visually reviewed.
+- All local links in both READMEs checked; both contain the same 48 illustrations.
+- Both task solutions and C reference implementations are byte-for-byte unchanged. Only comments changed in the existing Linux privilege and brk demos.
+- Repeated the 25 offline RV64I ELF tests using the unchanged previously assembled executables from the previous revision; all passed. These tests model syscalls, including partial I/O, EINTR, all byte values, failed brk and EOF.
+- Previous preparation: all 6 C demos compiled to RV64GC object files with Clang and temporary libc declarations (syntax/instruction check only); 11 native C-reference tests passed. These results are historical; no new native or target compiler runs are claimed.
+- New Arduino Uno R3 sketch is a conceptual example only, not part of the Linux build. It was not compiled for Arduino or run on a physical board.
+- GNU RISC-V GCC, target glibc and QEMU are unavailable in the preparation container. Full target GCC/glibc/QEMU execution not performed. On the intended AArch64 Debian host use make all && make test; optional model checks: make offline-test. The Python offline interpreter is deliberately limited and does not model a real Linux kernel.
+- Archive is a fresh single-commit snapshot, excluding superseded examples and previous Git history.
+
+CSR illustration revision (based on 4a40b82)
+- All 48 SVGs regenerated and parsed as XML; both README link sets checked.
+- 02d-permission.svg rendered to PNG and visually reviewed. It now distinguishes ordinary registers from sstatus, with each operand explained.
+- Only comments changed in demos/00_privilege.S; executable instructions and both task solutions unchanged. No new runtime tests performed.
+
+Logical sequence revision (based on f64067e)
+- Both READMEs contain the same 52 SVGs in identical order. All local links exist.
+- Reorganized introduction: memory -> modes -> CPU state -> CSR restrictions -> hardware check -> trap -> intentional ecall -> saved context -> sret -> complete syscall cycle.
+- Build and QEMU diagrams now accompany the first diagnostic experiment; CRT follows puts tracing; call/ecall comparison precedes the direct ecall example.
+- All SVGs regenerated, parsed and rasterized with CairoSVG; changed diagrams inspected visually. Source text, demos, solutions, reference implementations and Makefile are unchanged. No new runtime tests performed.
+
+2026-12-11: Teaching sequence extension: 55 SVG files generated/rendered; 55 identical ordered image links verified in each README; relative links checked. Four modified/new slides inspected after rendering. CSR example independently assembled using clang --target=riscv64-linux-gnu; llvm-objdump 100022f3 (csrr t0,sstatus), readelf bytes f3 22 00 10. Program sources unchanged; QEMU tests not repeated.

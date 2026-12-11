@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="12" refX="15" refY="6" orient="auto"><path d="M0 0L15 6L0 12Z" fill="#526F8D"/></marker></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#F7F9FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1280" height="10" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<rect x="0" y="10" width="12" height="710" rx="0" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="48" y="49" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#166AB3">ТЕОРИЯ</text>
+<text xml:space="preserve" x="48" y="102" font-family="Open Sans, sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#142D42">Два способа управлять устройствами</text>
+<text xml:space="preserve" x="48" y="145" font-family="Open Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142D42">Программа может работать без ОС или обращаться к её ядру</text>
+<rect x="48" y="190" width="572" height="380" rx="14" fill="#FFE5B5" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="230" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Без операционной системы</text>
+<rect x="100" y="254" width="468" height="68" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="334" y="295" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Программа</text>
+<rect x="100" y="476" width="468" height="65" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="334" y="516" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Устройство</text>
+<path d="M334 326 L334 472" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="354" y="385" font-family="Open Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#142D42">Прямое управление</text>
+<text xml:space="preserve" x="354" y="411" font-family="Open Sans, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#142D42">без ядра ОС</text>
+<rect x="660" y="190" width="572" height="380" rx="14" fill="#D8E9FC" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="684" y="230" font-family="Open Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142D42">Под управлением ОС</text>
+<rect x="712" y="254" width="468" height="68" rx="14" fill="#FFFFFF" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="946" y="295" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Программа</text>
+<rect x="712" y="476" width="468" height="65" rx="14" fill="#CDEEE2" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="946" y="516" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Устройство</text>
+<rect x="712" y="363" width="468" height="72" rx="14" fill="#E9DDFB" stroke="#8BA3B9" stroke-width="2"/>
+<text xml:space="preserve" x="946" y="406" font-family="Open Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#142D42">Ядро ОС</text>
+<path d="M946 326 L946 359" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<path d="M946 439 L946 472" stroke="#526F8D" stroke-width="3.5" fill="none" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="967" y="349" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#142D42">Запрос к ОС</text>
+<text xml:space="preserve" x="967" y="460" font-family="Open Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#142D42">Управление</text>
+<rect x="48" y="617" width="1184" height="63" rx="10" fill="#E5EEF7" stroke="none" stroke-width="2"/>
+<rect x="48" y="617" width="7" height="63" rx="2" fill="#166AB3" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="657" font-family="Open Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142D42">Bare metal — первый способ; Linux — второй. Далее рассмотрим Arduino как пример первого.</text>
+</svg>
